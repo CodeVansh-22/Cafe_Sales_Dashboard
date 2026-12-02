@@ -1,10 +1,6 @@
 # ☕ Cafe Sales Performance Dashboard 
 
-> **💡 Quick Tip:** Post ke saath apne **`Cafe_Dashboard`** sheet ka ek crisp screenshot (KPIs + Charts + Slicers) aur optional carousel slides zaroor attach karein taaki engagement badhe.
-
 ---
-
-## 📋 Copy-Paste Ready Post
 
 Excited to share my latest End-to-End Excel Data Analytics Project: **Cafe Sales Performance Dashboard**! ☕📊
 
@@ -42,11 +38,4 @@ Would love to hear your thoughts or feedback on this workflow! 👇
 
 #DataAnalytics #MicrosoftExcel #PowerQuery #DataVisualization #DashboardDesign #BusinessAnalytics #DataCleaning #PivotTables #PortfolioProject #DataAnalyst
 
----
 
-## ✅ Pre-Post Checklist (Interactive)
-
-- [ ] **Dashboard Screenshot:** Full-screen high-resolution image of `Cafe_Dashboard` attached
-- [ ] **Slicer Demo (Bonus):** 10-second screen recording showing slicers dynamically updating all graphs
-- [ ] **First Comment:** Add a link to your GitHub/Google Drive portfolio file in the first comment
-- [ ] **Formatting Check:** Remove Markdown symbols (`**`, `###`, `` ` ``) if pasting directly into LinkedIn's plain-text editor (or use a LinkedIn Unicode bold formatter)
